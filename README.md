@@ -2,25 +2,23 @@
 Project Overview
 Analyzed 12,129,513 rows of Mercedes-Benz sales data to uncover revenue trends, top-performing models, and regional distribution.
 
+<img width="2752" height="1536" alt="image" src="https://github.com/user-attachments/assets/302f79c8-c9fa-4373-88a7-e6332a73fa38" />
+
+
 Tools Used
-Python, Pandas, NumPy, Matplotlib, Plotly
+- Python, Pandas, NumPy, Matplotlib, Plotly
 
-Key Analysis Performed
+**Key Analysis Performed**
+- Data cleaning & preprocessing
+- Exploratory Data Analysis (EDA)
+- Time-series trend analysis
+- Model-wise revenue contribution
 
-Data cleaning & preprocessing
+**Regional sales comparison**
 
-Exploratory Data Analysis (EDA)
-
-Time-series trend analysis
-
-Model-wise revenue contribution
-
-Regional sales comparison
-
-Key Insights
-Electic pwered sales showed highest sales spike
-
-Certain regions consistently outperformed others
+**Key Insights**
+- Electic pwered sales showed highest sales spike
+- Certain regions consistently outperformed others
 
 Business Value
 This analysis can help in:
@@ -33,11 +31,11 @@ Pricing strategy optimization
 
 **data insights:**
 Top models are: 
-GLC
-A-Class
-GLE
-C-Class
-E-Class
+- GLC
+- A-Class
+- GLE
+- C-Class
+- E-Class
 <img width="855" height="524" alt="image" src="https://github.com/user-attachments/assets/10ea836d-5983-495f-b05c-85529807bf96" />
 
 Black and white body colors are major share. 
