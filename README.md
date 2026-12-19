@@ -2,6 +2,8 @@
 Project Overview
 Analyzed 12,129,513 sales data of Mercedes-Benz to uncover revenue trends, top-performing models, and regional distribution.
 
+![Mercedes-Benz 2020–2025 sales by model, fuel trends, horsepower and price, and colour preferences](assets/mercedes-benz-sales-2020-2025.webp)
+
 <img width="2752" height="1536" alt="image" src="https://github.com/user-attachments/assets/302f79c8-c9fa-4373-88a7-e6332a73fa38" />
 
 
